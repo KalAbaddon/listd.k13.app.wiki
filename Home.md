@@ -2,7 +2,7 @@ Welcome to the listd.k13.app wiki!
 
 First page is how to make a checklist!
 
-all you need to do is create a craft.md file,  orignize the data as follows ( spacing and line breaks are super important )
+all you need to do is create a **craft.md** file,  organize the data as follows ( spacing and line breaks before the lines are super important , trailing spaces at the end of the line is fine )
 
 ```---
 title: Pre Engine Start with Ground Power
