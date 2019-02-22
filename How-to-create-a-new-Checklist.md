@@ -48,7 +48,9 @@ under author tag put your name or the name of who wrote the orignal checklist yo
     craft:
         - AJS-37
         - Viggen
-    author: AUTHERSNAME```
+    author: AUTHERSNAME
+
+```
 
 # the above is all that is most imporatnt,  the rest is just helpfull to me.
 
