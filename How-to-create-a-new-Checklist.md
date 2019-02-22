@@ -32,6 +32,24 @@
 
 * https://raw.githubusercontent.com/KalAbaddon/listd.k13.app/master/user/pages/09.MiG-19P/RAZBAM.PreEngineStart/checklistnd.md
 
+Lastly in side the checklist.md ( or checklistnd.md ) are a few really important fields for sorting
+1. tag place conditions or type of checklist.  
+2. put the types as the second to last tag under tag.  
+3. Put weapon type ( i.e. a gpu checklist should have a tag of GBU ) as the LAST tag.  I may make it separate like craft later and it will be eaiser if it is the last one.
+
+under craft tag enter the diffrent names for the aircraft.
+
+under author tag put your name or the name of who wrote the orignal checklist you are transcribing / editing to fit 
+
+```taxonomy:
+    tag:
+        - ground
+        - engine off
+    craft:
+        - AJS-37
+        - Viggen
+    author: AUTHERSNAME```
+
 # the above is all that is most imporatnt,  the rest is just helpfull to me.
 
 
@@ -46,7 +64,7 @@
 
 
 
-There is no ned to include any pics,  I was only using them as place holders.
+There is no need to include any pics,  I was only using them as place holders.
 
 
 I think the cleanest way to ge tthis info to me is to make a fork of my project,  edit the page folder and files, and make a pull request ( will auto reject if anything out side of check list folders and pages that are commited,  I am not opposed to this,  just for fixing other stuff make a seprate request not connected to a checklist update or add. )
