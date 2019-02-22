@@ -51,6 +51,12 @@ i.e. I have a few checklists that have a location section
 
 Any step you want you can add a location text to and it will start the details with the Location in red.
 
+example code
+https://raw.githubusercontent.com/KalAbaddon/listd.k13.app/master/user/pages/04.A-10C/DCS.Prestart/checklist.md
+
+it in action
+https://listdev.k13.app/a-10c/dcs.prestart
+
 ### if you have an idea for something that your checklist needs like a location please let me know and maybe we can add it to the site and future checklists can use it as a variable also.
 
 
