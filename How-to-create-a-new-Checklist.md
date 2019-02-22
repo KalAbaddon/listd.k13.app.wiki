@@ -32,6 +32,21 @@
 
 * https://raw.githubusercontent.com/KalAbaddon/listd.k13.app/master/user/pages/09.MiG-19P/RAZBAM.PreEngineStart/checklistnd.md
 
+## I have adjusted the setup a bit,  If you have anything that should be an addition formating at the begine or end of a step or detail please create a section for it. 
+
+i.e. I have a few checklists that have a location section
+- step:
+  details:
+  location:
+- step:
+  details:
+- step:
+  details:
+  location:
+
+Any step you want you can add a location text to and it will start the details with the Location in red.
+
+
 Lastly in side the checklist.md ( or checklistnd.md ) are a few really important fields for sorting
 1. tag place conditions or type of checklist. (but not name,  put that only in title please)  
 2. put the types as the second to last tag under tag.  
@@ -51,6 +66,9 @@ under author tag put your name or the name of who wrote the orignal checklist yo
     author: AUTHERSNAME
 
 ```
+
+
+
 
 # the above is all that is most imporatnt,  the rest is just helpfull to me.
 
