@@ -1,3 +1,61 @@
+#### You can create a checklist by looking over the following pages to get an idea of the layout.
+
+#### Here are all the checklists currently on the site as and a few menu items (like home and about,  you can ignore these)
+
+* https://github.com/KalAbaddon/listd.k13.app/tree/master/user/pages
+
+#### And here is a folder layout using the F14 as an example
+
+#### Root page for ALL F14 checklists. 
+
+* https://github.com/KalAbaddon/listd.k13.app/tree/master/user/pages/05.F-14
+
+#### Once you are in that folder you can see the folders for each checklist
+
+#### for example the folder the "Official HeatBlur" "Cross Bleed Airstart" Checklist is as follows. 
+
+* https://github.com/KalAbaddon/listd.k13.app/tree/master/user/pages/05.F-14/HB.CrossBleedAirstart
+
+#### and under that folder we find the actual checklist file for the Cross Bleed Airstart Checklist.
+
+* https://github.com/KalAbaddon/listd.k13.app/blob/master/user/pages/05.F-14/HB.CrossBleedAirstart/checklist.md
+
+### So all that said if you want to assist all I need is a checklist.md file or a checklistnd.md file.
+
+*checklist.md is for checklists with a step and detail field,  checklist is if it only has steps.  If your steps have a few blank "details" please still use the checklist.md file and just do not add a detail line for any step that does not have a detail.  here are examples of both types.*
+
+#### example of file with not every step having a detail. (named checklist.md)
+
+* https://raw.githubusercontent.com/KalAbaddon/listd.k13.app/master/user/pages/05.F-14/HB.PostStartRIO/checklist.md
+
+#### example of a file with no steps having a detail (named checklist*nd*.md)
+
+* https://raw.githubusercontent.com/KalAbaddon/listd.k13.app/master/user/pages/09.MiG-19P/RAZBAM.PreEngineStart/checklistnd.md
+
+# the above is all that is most imporatnt,  the rest is just helpfull to me.
+
+
+#### So to add a checklist to an existing aircraft you would need to create the file like follows
+
+\05.F-14\AUTHORNAME.CheckListName\checklist.md
+
+
+#### To add a F-16 Prestart check in a format that only showed steps and zero details you would make a new folder with the highest number and name the file checklistnd.md ( at the time of writing folder number was 10,  this is no big deal and I can fix in a sec so dont sweat it  in fact I may remove the number sooner then later)
+
+\10.F-16\AUTHORNAME.PreStart\checklistnd.md
+
+
+
+There is no ned to include any pics,  I was only using them as place holders.
+
+Thanks
+KalAbaddon
+
+
+
+
+
+
 ```---
 title: Pre Engine Start with Ground Power
  
