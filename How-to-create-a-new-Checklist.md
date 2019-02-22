@@ -35,14 +35,19 @@
 ## I have adjusted the setup a bit,  If you have anything that should be an addition formating at the begine or end of a step or detail please create a section for it. 
 
 i.e. I have a few checklists that have a location section
-```- step:
+
+```
+
+- step:
   details:
   location:
 - step:
   details:
 - step:
   details:
-  location:```
+  location:
+
+```
 
 Any step you want you can add a location text to and it will start the details with the Location in red.
 
