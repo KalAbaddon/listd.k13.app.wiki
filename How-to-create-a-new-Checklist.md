@@ -48,6 +48,16 @@
 
 There is no ned to include any pics,  I was only using them as place holders.
 
+
+I think the cleanest way to ge tthis info to me is to make a fork of my project,  edit the page folder and files, and make a pull request ( will auto reject if anything out side of check list folders and pages that are commited,  I am not opposed to this,  just for fixing other stuff make a seprate request not connected to a checklist update or add. )
+
+Alt 1 you can send it to me via a pastebin for just the checklsit file and I will build up the rest
+alt 2 safe web link of some sort in a format that can be auto scanned for viruii (think google drive share of a folder with the structure "UNZIPPED" so that google can auto scan it)
+
+alt 3 what ever you can come up with that provides the least security concern about me accepting files from strangers on the internet and then posting it places for lots of other strangers to see, get effected by. :)
+
+
+
 Thanks
 KalAbaddon
 
