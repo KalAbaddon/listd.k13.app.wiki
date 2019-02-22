@@ -33,7 +33,7 @@
 * https://raw.githubusercontent.com/KalAbaddon/listd.k13.app/master/user/pages/09.MiG-19P/RAZBAM.PreEngineStart/checklistnd.md
 
 Lastly in side the checklist.md ( or checklistnd.md ) are a few really important fields for sorting
-1. tag place conditions or type of checklist.  
+1. tag place conditions or type of checklist. (but not name,  put that only in title please)  
 2. put the types as the second to last tag under tag.  
 3. Put weapon type ( i.e. a gpu checklist should have a tag of GBU ) as the LAST tag.  I may make it separate like craft later and it will be eaiser if it is the last one.
 
