@@ -51,6 +51,8 @@ i.e. I have a few checklists that have a location section
 
 Any step you want you can add a location text to and it will start the details with the Location in red.
 
+### if you have an idea for something that your checklist needs like a location please let me know and maybe we can add it to the site and future checklists can use it as a variable also.
+
 
 Lastly in side the checklist.md ( or checklistnd.md ) are a few really important fields for sorting
 1. tag place conditions or type of checklist. (but not name,  put that only in title please)  
